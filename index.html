@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Twin">
+<meta name="description" content="A whole second phone: its own lock screen, home screen, apps and accounts.">
+<title>Twin</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display&family=JetBrains+Mono:wght@300&family=Nunito:wght@800&family=Outfit:wght@200;600&display=swap">
+<link rel="stylesheet" href="css/twin.css">
+</head>
+<body>
+<div id="device">
+  <div id="screen" data-theme="dark">
+    <div id="home-wall" class="wall"><div class="wall-fill"></div></div>
+    <div id="home" class="layer"></div>
+    <div id="apps" class="layer"></div>
+    <div id="shade" class="layer"></div>
+    <div id="lock" class="layer"></div>
+    <div id="lockapp" class="layer"></div>
+    <div id="setup" class="layer"></div>
+    <div id="sheets" class="layer"></div>
+    <div id="banners"></div>
+    <div id="statusbar"></div>
+    <div id="homebar" aria-label="Home"><i></i></div>
+    <div id="off" class="layer on instant"></div>
+    <div id="dim"></div>
+  </div>
+  <button id="power" aria-label="Power button"></button>
+</div>
+<noscript><p style="color:#fff;padding:24px;font-family:sans-serif">Twin needs JavaScript.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
